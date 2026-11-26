@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GeoPoints - Pontos</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/api.js" defer></script>
+    <script src="js/ui.js" defer></script>
+    <script src="js/lista.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <h1>GeoPoints</h1>
+            <ul class="nav-links">
+                <li>
+                    <a class="active" href="index.html">Pontos</a>
+                </li>
+                <li>
+                    <a href="formulario.html">Cadastrar ponto</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="page-header">
+            <div>
+                <h2>Pontos Geográficos</h2>
+                <p class="subtitle">Gerencie seus pontos cadastrados.</p>
+            </div>
+            <a href="formulario.html" class="button primary">
+                + Novo ponto
+            </a>
+        </div>
+        <section class="card">
+            <div class="filter-area">
+                <label for="filtro">Pesquisar pontos:</label>
+                <input
+                    type="search"
+                    id="filtro"
+                    placeholder="Pesquisar por nome ou descrição..."
+                    aria-label="Pesquisar pontos por nome ou descrição"
+                >
+            </div>
+            <p id="total-pontos" class="counter">0 pontos</p>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Nome</th>
+                            <th>Descrição</th>
+                            <th>Latitude</th>
+                            <th>Longitude</th>
+                            <th>Ações</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="tabela-pontos">
+                    </tbody>
+                </table>
+            </div>
+            <p
+                id="mensagem"
+                class="message hidden"
+                role="status"
+            ></p>
+        </section>
+    </main>
+</body>
+</html>

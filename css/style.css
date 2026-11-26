@@ -1,0 +1,396 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Noto Sans', Arial, sans-serif;
+    background-color: #fff;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+header {
+    background-color: #000;
+    border-bottom: 1px solid #222;
+}
+
+.navbar {
+    max-width: 1100px;
+    margin: auto;
+    padding: 18px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h1 {
+    color: #fff;
+    margin: 0;
+    font-size: 18px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #ddd;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #fff;
+    font-weight: bold;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.container.narrow {
+    max-width: 800px;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 30px;
+    color: #111;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    color: #555;
+}
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    gap: 15px;
+}
+
+.page-header h2 {
+    margin-top: 0;
+    margin-bottom: 12px;
+    color: #111;
+}
+
+.page-header p {
+    color: #666;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.page-header .eyebrow {
+    color: #000;
+    margin-bottom: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.card {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #e5e5e5;
+}
+
+.button,
+.action-button,
+.action-link {
+    display: inline-block;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    border: 1px solid #000;
+    background-color: #000;
+    color: #fff;
+    transition: background-color 0.2s ease;
+}
+
+.button.primary,
+.button.secondary,
+.button.danger-outline,
+.action-link,
+.action-button,
+.action-button.delete {
+    background-color: #000;
+    border-color: #000;
+    color: #fff;
+}
+
+.button:hover,
+.action-link:hover,
+.action-button:hover {
+    background-color: #333;
+    border-color: #333;
+    color: #fff;
+}
+
+.button.secondary {
+    background-color: #666;
+    border-color: #666;
+}
+
+.button.secondary:hover {
+    background-color: #444;
+    border-color: #444;
+}
+
+.button.danger-outline{
+    background-color: #fff;
+    border-color: #000;
+    color: #000;
+}
+
+.button.danger-outline:hover,
+.action-button.delete:hover {
+    background-color: #000;
+    border-color: #000;
+    color: #fff;
+}
+
+.button:disabled,
+.button.primary:disabled {
+    background-color: #b5b5b5;
+    border-color: #b5b5b5;
+    color: #fff;
+    cursor: not-allowed;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.action-link,
+.action-button {
+    margin-right: 8px;
+    margin-bottom: 5px;
+}
+
+.filter-area {
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-weight: 800;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #222;
+}
+
+button {
+    font-family: 'Noto Sans', Arial, sans-serif;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 13px 15px;
+    border: 2px solid #000;
+    border-radius: 8px;
+    font-family: 'Noto Sans', Arial, sans-serif;
+    font-size: 16px;
+    margin-bottom: 15px;
+    background-color: #fff;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #111;
+    box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.08);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.field {
+    margin-bottom: 20px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th,
+td {
+    padding: 13px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #f1f1f1;
+    color: #111;
+}
+
+tr:hover {
+    background-color: #f9f9f9;
+}
+
+.counter {
+    display: inline-block;
+    background-color: #eee;
+    color: #111;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+
+.message {
+    padding: 12px;
+    margin-top: 15px;
+    border-radius: 5px;
+}
+
+.message.info {
+    background-color: #eee;
+    color: #333;
+}
+
+.message.success {
+    background-color: #e6f4ea;
+    color: #1e6b34;
+}
+
+.message.error {
+    background-color: #fdeaea;
+    color: #b00020;
+}
+
+.hidden {
+    display: none;
+}
+
+.detail-content {
+    padding-top: 5px;
+}
+
+.detail-title {
+    padding-bottom: 22px;
+    margin-bottom: 25px;
+    border-bottom: 1px solid #ddd;
+}
+
+.detail-title h2 {
+    color: #111;
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+.detail-title p {
+    color: #000;
+    margin: 0;
+    line-height: 1.6;
+}
+
+.detail-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.detail-item {
+    background-color: #f7f7f7;
+    border: 1px solid #e5e5e5;
+    border-radius: 8px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    overflow-wrap: anywhere;
+}
+
+.detail-item span {
+    color: #666;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.detail-item strong {
+    color: #111;
+    font-size: 15px;
+}
+
+.detail-item.full {
+    grid-column: 1 / -1;
+}
+
+.point-name {
+    color: #111;
+}
+
+.page-header .subtitle {
+    color: #000;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .page-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .card {
+        padding: 18px;
+    }
+
+    .form-grid,
+    .detail-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .detail-item.full {
+        grid-column: auto;
+    }
+
+    th,
+    td {
+        padding: 9px;
+        font-size: 13px;
+    }
+}

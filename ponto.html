@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GeoPoints - Detalhes</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/api.js" defer></script>
+    <script src="js/ui.js" defer></script>
+    <script src="js/detalhe.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <h1>GeoPoints</h1>
+            <ul class="nav-links">
+                <li>
+                    <a class="active" href="index.html">Pontos</a>
+                </li>
+
+                <li>
+                    <a href="formulario.html">Cadastrar ponto</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main class="container narrow">
+        <a href="index.html" class="back-link">
+            ← Voltar para pontos
+        </a>
+        <div class="page-header">
+            <div>
+                <p class="eyebrow">INFORMAÇÕES DO LOCAL</p>
+                <h2>Detalhes do ponto</h2>
+                <p class="subtitle">Confira os dados deste registro.</p>
+            </div>
+        </div>
+        <section class="card">
+            <p
+                id="mensagem"
+                class="message hidden"
+            ></p>
+            <div id="detalhes" class="detail-content hidden">
+                <div class="detail-title">
+                    <h2 id="detalhe-nome"></h2>
+                    <p id="detalhe-descricao"></p>
+                </div>
+                <div class="detail-grid">
+                    <div class="detail-item">
+                        <span>LATITUDE</span>
+                        <strong id="detalhe-latitude"></strong>
+                    </div>
+                    <div class="detail-item">
+                        <span>LONGITUDE</span>
+                        <strong id="detalhe-longitude"></strong>
+                    </div>
+                    <div class="detail-item full">
+                        <span>IDENTIFICADOR (ID)</span>
+                        <strong id="detalhe-id"></strong>
+                    </div>
+                </div>
+                <div class="form-actions">
+                    <a href="index.html" class="button secondary">
+                        Voltar
+                    </a>
+                    <button
+                        type="button"
+                        class="button danger-outline"
+                        id="excluir">
+                        Excluir ponto
+                    </button>
+                    <a
+                        href="#"
+                        class="button primary"
+                        id="editar">
+                        Editar ponto
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

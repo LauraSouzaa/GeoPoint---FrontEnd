@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GeoPoints - Cadastro</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/api.js" defer></script>
+    <script src="js/ui.js" defer></script>
+    <script src="js/formulario.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <h1>GeoPoints</h1>
+            <ul class="nav-links">
+                <li>
+                    <a href="index.html">Pontos</a>
+                </li>
+                <li>
+                    <a class="active" href="formulario.html">Cadastrar ponto</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main class="container narrow">
+        <a href="index.html" class="back-link">
+            ← Voltar para pontos
+        </a>
+        <div class="page-header">
+            <div>
+                <p class="eyebrow">GERENCIAMENTO GEOGRÁFICO</p>
+                <h2 id="titulo-formulario">Cadastrar novo ponto</h2>
+                <p class="subtitle">Preencha as informações do local geográfico.</p>
+            </div>
+        </div>
+        <section class="card">
+            <p
+                id="mensagem"
+                class="message hidden"
+                role="status"
+            ></p>
+            <form id="form-ponto" autocomplete="off" novalidate>
+                <div class="field">
+                    <label for="name">Nome *</label>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        maxlength="100"
+                        placeholder="Ex.: Praça Central"
+                        required>
+                </div>
+                <div class="field">
+                    <label for="description">Descrição</label>
+                    <textarea
+                        id="description"
+                        name="description"
+                        maxlength="255"
+                        rows="4"
+                        placeholder="Descrição do local..."
+                    ></textarea>
+                </div>
+                <div class="form-grid">
+                    <div class="field">
+                        <label for="latitude">Latitude *</label>
+                        <input
+                            type="number"
+                            id="latitude"
+                            name="latitude"
+                            min="-90"
+                            max="90"
+                            step="any"
+                            placeholder="Ex.: -28.2825"
+                            required>
+                    </div>
+                    <div class="field">
+                        <label for="longitude">Longitude *</label>
+                        <input
+                            type="number"
+                            id="longitude"
+                            name="longitude"
+                            min="-180"
+                            max="180"
+                            step="any"
+                            placeholder="Ex.: -52.7869"
+                            required>
+                    </div>
+                </div>
+                <div class="form-actions">
+                    <a href="index.html" class="button secondary">
+                        Cancelar
+                    </a>
+                    <button
+                        type="submit"
+                        class="button primary"
+                        id="botao-salvar">
+                        Salvar ponto
+                    </button>
+                </div>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
