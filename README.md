@@ -1,7 +1,5 @@
 # GeoPoints - CRUD de Pontos Geográficos
 
-Trabalho G2 da disciplina de Desenvolvimento Frontend.
-
 ## Integrantes:
 - João Pedro Lantelme | Matrícula: 1139790
 - Laura Portella de Souza |1139306
