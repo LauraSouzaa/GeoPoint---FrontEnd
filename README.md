@@ -1,4 +1,4 @@
-# GeoPoints - CRUD de Pontos Geográficos
+# GeoSpace - CRUD de Pontos Geográficos
 
 ## Integrantes:
 - João Pedro Lantelme | Matrícula: 1139791
